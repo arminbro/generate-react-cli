@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "chalk": "6.0.1",
-    "commander": "15.0.0",
+    "commander": "15.1.0",
     "fs-extra": "11.4.1",
     "inquirer": "14.2.5",
     "lodash": "4.18.1"
